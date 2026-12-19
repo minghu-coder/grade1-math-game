@@ -12,6 +12,7 @@
 https://minghu-coder.github.io/grade1-math-game/
 
 用手机、平板或电脑浏览器（推荐 Chrome / Edge / Safari）打开即可，支持中文语音自动读题。
+已适配手机竖屏（iPhone / 安卓手机 320–430px 宽）：竖屏重新排版、按钮加大、逐关可上下滚动。
 
 ## 怎么玩
 
